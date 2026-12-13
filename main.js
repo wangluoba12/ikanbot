@@ -476,7 +476,7 @@ function detail(sourceId) {
       title: title.slice(0, 128),
       currentEpisode: order,
       videoUrl: episode.url,
-      pageUrl: BASE + "/play/" + id,
+      playPage: BASE + "/play/" + id,
       referer: BASE + "/",
     });
   }
